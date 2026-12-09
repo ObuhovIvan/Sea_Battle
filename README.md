@@ -37,7 +37,7 @@
 ### Подготовка репозитория
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com/Bananka123321/Sea_Battle.git
+   git clone https://github.com/ObuhovIvan/Sea_Battle.git
    cd Sea_Battle
    ```
 
@@ -97,5 +97,5 @@
    См. файл [LICENSE](./LICENSE)
 
 ## Авторы
-- Bananka123321 ([Иван](https://github.com/Bananka123321))
+- ObuhovIvan ([Иван](https://github.com/ObuhovIvan))
 - pomidorchik03 ([Буда](https://github.com/pomidorchik03))
